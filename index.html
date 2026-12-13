@@ -1,216 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LoricaOS Enterprise — high-assurance, capability-confined isolation</title>
-<meta name="description" content="The commercial home of LoricaOS: a high-assurance, capability-confined operating system for isolating secrets and workloads. Open core, paid assurance — and every dollar funds security audits and open engineering.">
-<link rel="canonical" href="https://loricaos.com/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="LoricaOS Enterprise — high-assurance, capability-confined isolation">
-<meta property="og:description" content="Open core, paid assurance. Revenue funds security audits and open driver/kernel/userspace engineering — built to break even, not to extract.">
-<meta property="og:url" content="https://loricaos.com/">
-<meta property="og:image" content="https://loricaos.com/assets/wallpaper.png">
-<meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icon-square.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoricaOS Enterprise — Design partners</title>
+  <meta name="description" content="Help shape the LoricaOS Enterprise roadmap. Discuss fleet management, workload isolation, and the evidence you need to evaluate a build.">
+  <link rel="canonical" href="https://loricaos.com/">
+  <meta property="og:title" content="LoricaOS Enterprise — Design partners">
+  <meta property="og:description" content="An invitation to shape proposed services for the open-source LoricaOS project.">
+  <meta property="og:url" content="https://loricaos.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://loricaos.com/assets/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b1026">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="apple-touch-icon" href="assets/mark.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/inter-latin.woff2">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enterprise.css">
+  <script src="nav.js" defer></script>
 </head>
-<body>
-
-<!-- ───────────────────────── NAV ───────────────────────── -->
-<header class="nav" id="top">
-  <a class="nav__brand" href="#top" aria-label="LoricaOS Enterprise home">
-    <img src="assets/logo.png" alt="LoricaOS" height="26">
-    <span class="nav__edition">Enterprise</span>
-  </a>
-  <nav class="nav__links">
-    <a href="#model">Model</a>
-    <a href="#mission">Mission</a>
-    <a href="#enterprise">Enterprise</a>
-    <a href="https://loricaos.org" target="_blank" rel="noopener">Open project ↗</a>
-    <a class="nav__cta" href="#contact">Get in touch</a>
-  </nav>
-</header>
-
-<!-- ───────────────────────── HERO ───────────────────────── -->
-<section class="hero">
-  <div class="hero__bg" aria-hidden="true"></div>
-  <div class="hero__inner">
-    <p class="eyebrow">Open core · paid assurance · funded by mission, not margin</p>
-    <h1>Isolation you can <span class="accent">prove</span>,<br>not just assert.</h1>
-    <p class="lede">
-      LoricaOS is a from-scratch, capability-confined operating system with no root and
-      a deliberately minimal trusted base. The commercial edition wraps it in the things
-      a serious deployment needs — certified builds, attestation, fleet policy, and
-      support — for workloads where isolating secrets and tenants is the whole job.
-    </p>
-    <div class="cta">
-      <a class="btn btn--primary" href="#contact">Become a design partner</a>
-      <a class="btn btn--ghost" href="https://loricaos.org" target="_blank" rel="noopener">Explore the open project</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/logo.svg" width="149" height="28" alt="LoricaOS"><span>Enterprise</span></a>
+      <button class="menu" hidden aria-controls="navigation" aria-expanded="false">Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#enterprise">Roadmap</a>
+        <a href="#model">Open source</a>
+        <a href="https://loricaos.org/" class="external">Community</a>
+        <a href="#contact" class="source">Get in touch</a>
+      </nav>
     </div>
-    <p class="disclaimer">
-      <strong>Built in the open, honest about maturity.</strong> LoricaOS is early — a v1
-      research-grade system hardening toward production. We'd rather have the right design
-      partners now than oversell a finished product.
-    </p>
-  </div>
-</section>
-
-<!-- ───────────────────────── MODEL ───────────────────────── -->
-<section class="section" id="model">
-  <h2 class="section__title">Open core, paid assurance</h2>
-  <p class="section__sub">The operating system is open and stays open. What you pay for is the work and the guarantees on top of it — never a wall around someone else's contribution.</p>
-
-  <div class="grid grid--2">
-    <article class="card card--open">
-      <h3>Always open</h3>
-      <ul class="ticks">
-        <li>The whole OS — kernel, userland, the capability model</li>
-        <li>Every driver, and all community &amp; vendor contributions</li>
-        <li>The package ecosystem and the desktop</li>
-      </ul>
-      <p class="card__foot">Source-available, hackable, yours. The commons never gets walled off.</p>
-    </article>
-    <article class="card card--paid">
-      <h3>Commercial</h3>
-      <ul class="ticks">
-        <li>Support &amp; SLA, and a tested stable update channel</li>
-        <li>Certified, reproducible, <em>attested</em> builds</li>
-        <li>Warden — fleet identity, capability policy, and enrollment</li>
-        <li>The high-assurance hypervisor &amp; confidential-compute tooling</li>
-      </ul>
-      <p class="card__foot">Your own engineering and services — what we build and stand behind, not what the community gave.</p>
-    </article>
-  </div>
-  <p class="model__note">
-    Drivers and community work live in the open core, where everyone shares them. We monetize
-    assurance, management, and support — the things that are genuinely ours to sell. If we ever
-    take a community contribution into a commercial component, it's under a clear, up-front
-    agreement, never a surprise.
-  </p>
-</section>
-
-<!-- ───────────────────────── MISSION ───────────────────────── -->
-<section class="section section--mission" id="mission">
-  <h2 class="section__title">Where your money goes</h2>
-  <p class="section__sub">A different kind of vendor: this isn't a margin business. It's a way to keep the work funded.</p>
-
-  <div class="mission__statement">
-    <p>
-      LoricaOS is not built to maximize profit. Every dollar that comes in through the
-      commercial edition is pointed back at the thing itself:
-    </p>
-    <ul class="mission__list">
-      <li><span class="m">Independent security audits</span> — paying outside experts to attack the kernel and find what we can't.</li>
-      <li><span class="m">Paid engineering</span> — funding real driver, kernel, and userspace work, all of it landing in the open core that everyone uses.</li>
-      <li><span class="m">Keeping it alive</span> — the goal is to break even and stay funded, not to extract.</li>
-    </ul>
-    <p class="mission__why">
-      That's not just principle — it's why the incentives are safe to trust. There's no
-      investor pressure to rug-pull a license, no reason to starve the open core to upsell
-      you. When you pay for LoricaOS Enterprise, you're funding a more-audited, better-supported,
-      more-secure system that <strong>stays open</strong>. The money compounds into the commons,
-      not away from it.
-    </p>
-  </div>
-</section>
-
-<!-- ───────────────────────── ENTERPRISE ───────────────────────── -->
-<section class="section" id="enterprise">
-  <h2 class="section__title">What the enterprise edition is for</h2>
-  <p class="section__sub">One primitive — capability-confined isolation — applied to the three things organizations most need to keep apart.</p>
-
-  <div class="grid grid--3">
-    <article class="card">
-      <h3>Isolate workloads <span class="tag">building</span></h3>
-      <p>A minimal, attestable, capability-confined type-1 hypervisor. Run untrusted tenants — or a rented-GPU AI workload — with a trusted base small enough to audit, instead of a 30-million-line host you have to take on faith.</p>
-    </article>
-    <article class="card">
-      <h3>Isolate secrets <span class="tag">building</span></h3>
-      <p>The OS that guards the keys, not the one that runs the compute. Encrypted-at-rest, capability-gated, attested — the root of trust an AI or data deployment asks before it releases anything.</p>
-    </article>
-    <article class="card">
-      <h3>Isolate authority <span class="tag">building</span></h3>
-      <p>Warden — a capability-native directory. Fleet identity and policy expressed as capability grants, not registry sprawl. Software-airgap a role by simply not granting it the network.</p>
-    </article>
-  </div>
-
-  <div class="grid grid--3 enterprise__svc">
-    <article class="card card--svc">
-      <h3>Support &amp; SLA</h3>
-      <p>Direct access to the people who wrote it, and a tested stable channel rather than the bleeding edge.</p>
-    </article>
-    <article class="card card--svc">
-      <h3>Certified builds</h3>
-      <p>Reproducible, signed, attestable images on a validated hardware list — so "it's running trusted LoricaOS" is something you can <em>verify</em>.</p>
-    </article>
-    <article class="card card--svc">
-      <h3>Long-term assurance</h3>
-      <p>The audits and hardening your subscription funds, delivered back as a system you can defend to a regulator.</p>
-    </article>
-  </div>
-</section>
-
-<!-- ───────────────────────── WHO ───────────────────────── -->
-<section class="section section--alt" id="who">
-  <h2 class="section__title">Who it's for</h2>
-  <p class="section__sub">Not "a lighter Linux for everyone." A sharper tool for the people who have to prove isolation, not just claim it.</p>
-  <div class="who">
-    <span>Confidential &amp; multi-tenant compute</span>
-    <span>Teams fleeing big-TCB hypervisors</span>
-    <span>Regulated &amp; sovereign environments</span>
-    <span>Secret / key-management appliances</span>
-    <span>Anyone who must <em>attest</em> what they run</span>
-  </div>
-</section>
-
-<!-- ───────────────────────── CONTACT ───────────────────────── -->
-<section class="section section--contact" id="contact">
-  <h2 class="section__title">Talk to us</h2>
-  <p class="section__sub">
-    It's early, and that's the point — the right design partners shape what this becomes.
-    If your workload lives or dies on provable isolation, we'd like to hear about it.
-  </p>
-  <div class="cta cta--center">
-    <a class="btn btn--primary" href="mailto:enterprise@loricaos.com">enterprise@loricaos.com</a>
-    <a class="btn btn--ghost" href="https://github.com/LoricaOS" target="_blank" rel="noopener">See the work ↗</a>
-  </div>
-</section>
-
-<!-- ───────────────────────── FOOTER ───────────────────────── -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="assets/logo.png" alt="LoricaOS" height="22">
-      <p>High-assurance, capability-confined isolation. Open core, paid assurance — funded to break even and keep the work going.</p>
-    </div>
-    <nav class="footer__cols">
+  </header>
+  <main id="main">
+    <section class="wrap invitation" aria-labelledby="intro">
       <div>
-        <h4>Project</h4>
-        <a href="https://loricaos.org" target="_blank" rel="noopener">Open project (.org)</a>
-        <a href="https://github.com/LoricaOS" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.com/LoricaOS/Aegis" target="_blank" rel="noopener">Aegis kernel</a>
+        <p class="eyebrow">Design partners</p>
+        <h1 id="intro">What should a<br>program be<br>allowed to do?</h1>
+        <p class="lede">LoricaOS grants permissions to individual programs. We’re looking for teams to help design the tools to manage those permissions across a fleet.</p>
+        <div class="actions">
+          <a class="button primary" href="#contact">Talk to us <span aria-hidden="true">→</span></a>
+          <a class="button" href="https://docs.loricaos.org/security-model/">Security model</a>
+        </div>
       </div>
+      <div class="availability">
+        <div>
+          <h2>Enterprise is a proposal.</h2>
+          <p>There’s no commercial release, certification, supported hardware list or service agreement today.</p>
+          <a class="text-link" href="https://loricaos.org/try/">Try the experimental Community desktop <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="enterprise" aria-labelledby="roadmap-title">
+      <div class="wrap section">
+        <p class="eyebrow">Roadmap</p>
+        <h2 id="roadmap-title">Questions we’re exploring.</h2>
+        <dl>
+          <div>
+            <dt>Workload isolation</dt>
+            <dd>Which parts of a workload need the network, storage or a device? We want to explore how a minimal hypervisor could keep those responsibilities separate.</dd>
+          </div>
+          <div>
+            <dt>Fleet policy</dt>
+            <dd>What should change when a machine joins or leaves a fleet? Warden is our proposal for managing enrollment, identity and capability grants.</dd>
+          </div>
+          <div>
+            <dt>Builds and support</dt>
+            <dd>What evidence would you need before rolling out an update? We’re considering reproducible builds, attestation and longer support windows for specific hardware.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section id="model" class="wrap section model" aria-labelledby="model-title">
       <div>
-        <h4>Enterprise</h4>
-        <a href="#model">The model</a>
-        <a href="#mission">Where your money goes</a>
-        <a href="mailto:enterprise@loricaos.com">Get in touch</a>
+        <p class="eyebrow">Open source</p>
+        <h2 id="model-title">One shared system.</h2>
       </div>
+      <div id="mission">
+        <p>The kernel, userland, drivers and desktop are open source. The Community edition is available now for experiments in an offline virtual machine.</p>
+        <p>We want paid support and management tools to fund independent audits and engineering in the open project. We won’t move community contributions into a commercial product without prior agreement.</p>
+        <a class="text-link" href="https://github.com/LoricaOS">Explore the source <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="band" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section">
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Tell us about one workload.</h2>
+        <p class="summary">Describe what needs to run, what it should be able to access, and what you would test first. A short example is enough. Leave out private data and credentials.</p>
+        <a class="button primary" href="mailto:enterprise@loricaos.com?subject=LoricaOS%20design%20partner">enterprise@loricaos.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div><a class="brand" href="#top"><img src="assets/logo.svg" width="144" height="27" alt="LoricaOS"></a>
+      <p>Created by Dylan Hart.</p></div>
+    <nav aria-label="Project">
+      <a href="https://loricaos.org/">Community</a>
+      <a href="https://docs.loricaos.org/">Documentation</a>
+      <a href="https://github.com/LoricaOS">GitHub</a>
     </nav>
-  </div>
-  <div class="footer__base">
-    <span>© LoricaOS. Created by Dylan Hart.</span>
-    <span>Built with Claude Code.</span>
-  </div>
-</footer>
-
+  </footer>
 </body>
 </html>
